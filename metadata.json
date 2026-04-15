@@ -1,0 +1,6 @@
+{
+  "name": "TrafficFlow: 2D Traffic Simulator",
+  "description": "An interactive 2D car traffic simulation with multi-lane roads, intersections, and traffic lights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
